@@ -7,8 +7,8 @@ description: >-
   Replaced a 2,000-page physical songbook at a high-volume karaoke venue with a
   digital app, from pitch to live weekend launch.
 stats:
-  - value: ~70K
-    label: users/month, still live
-  - value: 90%
-    label: less staff assist time
+  - value: 3 weeks
+    label: project length
+  - value: "16"
+    label: private karaoke rooms
 ---
