@@ -51,19 +51,17 @@ about:
     - Civic Tech
     - Creative Agencies
   highlights:
-    - label: 0→1 product builds
-      text: problem framing and discovery through design, build, and launch.
-    - label: CMS & platform strategy
-      text: large-scale migrations, governance design, accessibility compliance.
-    - label: Cross-functional delivery
-      text: partnering with engineering, IT, marketing, and leadership.
-    - label: Front-end fluency
-      text: >-
-        I prototype, build, and work directly with developers without
-        translation loss.
+    - label: Design
+      text: research, wireframes, prototypes and usability testing.
+    - label: Development
+      text: HTML/CSS templates, web pages and microsites
+    - label: CMS migrations
+      text: content audits, migration planning, cleanup and launch.
+    - label: Governance
+      text: policies, permissions and workflows that keep a site in order.
 contact:
   eyebrow: 04 — Contact
-  headline: Open to Product Designer roles in ed-tech, SaaS, civic tech, and consulting.
+  headline: Open to UX and web platform roles in higher ed, government and healthcare.
   email: contact@tmndesigns.com
   linkedin_url: https://www.linkedin.com/in/toninicolas/
   location_line: Mount Vernon, Washington · © 2026 Toni Nicolas
