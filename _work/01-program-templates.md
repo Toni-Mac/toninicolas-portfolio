@@ -7,8 +7,8 @@ description: >-
   Unified 120+ academic program pages into one student-centered design system,
   replacing a confusing, inconsistent catalog.
 stats:
-  - value: 79%
-    label: lower bounce rate
-  - value: 22%
-    label: more Apply Now clicks
+  - value: 100+
+    label: programs
+  - value: "1"
+    label: shared template system
 ---
